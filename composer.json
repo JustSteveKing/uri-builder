@@ -22,9 +22,9 @@
   },
   "require-dev": {
     "roave/security-advisories": "dev-latest",
-    "pestphp/pest": "^1.8",
-    "phpstan/phpstan": "^1.8",
-    "laravel/pint": "^0.2.3",
+    "pestphp/pest": "^1.23.1",
+    "phpstan/phpstan": "^1.12.32",
+    "laravel/pint": "^0.2.4",
     "thecodingmachine/phpstan-safe-rule": "^1.2"
   },
   "prefer-stable": true,
